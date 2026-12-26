@@ -1,0 +1,13 @@
+.vs/
+bin/
+obj/
+build/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.user
+*.log
+credential.dat
+cards.txt
+.env
